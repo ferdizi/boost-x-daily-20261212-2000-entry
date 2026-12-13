@@ -22,6 +22,11 @@ const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 const targetPath = join(outputDir, "POSTS.json");
 
 function readPostList(path: string): string[] {
+  if (!existsSync(path)) {
+    throw new Error(
+      `POSTS.json not found at ${path}: the entry list must sit beside main.ts`,
+    );
+  }
   const parsed: unknown = JSON.parse(readFileSync(path, "utf8"));
   if (typeof parsed !== "object" || parsed === null) {
     throw new Error("POSTS.json must hold an object with a posts list");
