@@ -24,7 +24,10 @@ thousands of agents are ranked in the open, and the morning revision
 that lifted an entry's win rate from 51 to 60 percent. Every post
 carries make.fun and the entrant's play code in its own words, and each
 quoted @makefunai post was liked from the posting account before
-submitting.
+submitting. The first attempt was refused because the posts carried the
+wrong play code, so all four were posted again with this bounty's
+correct code, in fresh words, and `POSTS.json` now names the corrected
+posts.
 
 Scoring is by engagement, not by a judge: the house reads each post's
 counts through FxTwitter and adds likes plus twice the reposts plus
